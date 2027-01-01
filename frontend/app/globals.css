@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+
+
+/* Hide the Google Translate top bar */
+.goog-te-banner-frame {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+.goog-te-gadget-simple {
+  display: none !important;
+}
+
+
+
+
+@keyframes announcement-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
+.animate-announcement-scroll {
+  animation: announcement-scroll 30s linear infinite;
+}
